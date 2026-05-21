@@ -89,7 +89,7 @@ h1 {
 
 @font-face {
     font-family: 'HeadingNowTrial-65Medium';
-    src: url('../폰트/HeadingNowTrial-65Medium.ttf') format('truetype');
+    src: url('../font/HeadingNowTrial-65Medium.ttf') format('truetype');
 }
 
 .cover1 > h1{
@@ -100,7 +100,7 @@ h1 {
 
 @font-face {
     font-family: 'FUTRFW';
-    src: url('../폰트/FUTRFW.TTF') format('truetype');
+    src: url('../font/FUTRFW.TTF') format('truetype');
 }
 
 .cover2 > h1{
