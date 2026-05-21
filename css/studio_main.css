@@ -375,7 +375,7 @@ h6 {
 }
 
 .popup>h5:hover {
-    background: #dadada url(../images/go_link.png) no-repeat left 300px center;
+    background: url(../images/go_link.png) no-repeat left 300px center;
 }
 
 .popup>h4:hover {
