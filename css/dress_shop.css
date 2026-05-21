@@ -130,8 +130,13 @@ h3 {
     overflow: hidden;
 }
 
+.b_img a img{
+    transition: all 0.4s;
+}
+
 .b_box li:hover .b_img a img {
-    transform: scale(1.2, 1.2);
+    transform: scale(1.1, 1.1);
+    transition: all 0.4s;
 }
 
 .img_track {
