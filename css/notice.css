@@ -1,0 +1,326 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 16px;
+    line-height: 26px;
+    color: #333;
+}
+
+.left {
+    text-align: left;
+}
+
+/* ==============================header_wrap============================ */
+
+#header_wrap {
+    height: 60px;
+    background-color: #ffffffcc;
+    border-bottom: 1px solid #e6e6e6;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.header {
+    height: 60px;
+    width: 1320px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding-top: 10px;
+}
+
+.logo a img {
+    height: 40px;
+}
+
+.util {
+    display: flex;
+}
+
+.util>li>a {
+    display: block;
+    padding: 8px 0px 16px 0px;
+    width: 150px;
+    border-bottom: 1px solid #ffffff00;
+    text-align: center;
+    letter-spacing: 2px;
+
+}
+
+.util>li>a:hover {
+    border-bottom: 1px solid #666666;
+    font-weight: bold;
+}
+
+/* submenu */
+
+.submenu {
+    width: 100%;
+    display: none;
+}
+
+.submenu>li>a {
+    display: block;
+    background-color: #ffffffd2;
+    text-align: center;
+    padding: 10px;
+    border-bottom: 1px solid #dadada;
+}
+
+.submenu>li>a:hover {
+    background-color: #ffffff93;
+    border-bottom: 1px solid #888888;
+    font-weight: 600;
+}
+
+.util>li:hover .submenu {
+    display: block;
+}
+
+
+/* =====================refund_wrap============================== */
+
+
+
+#refund_wrap {
+    height: 1020px;
+    width: 1320px;
+    margin: 0 auto;
+    text-align: center;
+    box-sizing: border-box;
+    padding-top: 150px;
+}
+
+#refund_wrap>h2 {
+    font-size: 40px;
+    font-weight: 700;
+    background-color: #e6e6e6;
+    width: 580px;
+    padding: 30px 0;
+    margin-left: 370px;
+    margin-bottom: 20px;
+}
+
+.refund_box {
+    width: 1320px;
+    height: 630px;
+    border: 1px solid #333;
+    margin: 100px 0;
+    padding: 50px 0px;
+    box-sizing: border-box;
+}
+
+.refund {
+    display: flex;
+    justify-content: space-between;
+}
+
+.refund>li {
+    width: 660px;
+    height: 530px;
+    padding: 0 40px;
+}
+
+.refund li:nth-child(1) {
+    border-right: 1px solid #8F8F8F;
+}
+
+.h33 {
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+h3 {
+    font-size: 32px;
+    font-weight: 800;
+    padding: 0 30px;
+}
+
+.h33>div {
+    width: 1px;
+    height: 32px;
+    background-color: #8F8F8F;
+}
+
+.refund>li>h4 {
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.refund>li>p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.bold {
+    font-size: 20px;
+    font-weight: 900;
+}
+
+table {
+    width: 580px;
+    height: 210px;
+    background-color: #f1f1f1;
+    margin-top: 60px;
+    border: 2px solid #333;
+    border-collapse: collapse;
+}
+
+th {
+    font-size: 20px;
+    border: 1px solid #333;
+}
+
+td {
+    font-size: 16px;
+    text-align: left;
+    padding-left: 10px;
+    border: 1px solid #333;
+}
+
+.re_no {
+    width: 580px;
+    height: 210px;
+    background-color: #EFEFEF;
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+    padding-top: 75px;
+    margin-top: 70px;
+}
+
+.re_no>p {
+    text-align: left;
+    color: rgb(219, 0, 0);
+    padding-left: 20px;
+}
+
+.re_no>.bold {
+    margin-top: 10px;
+    padding-right: 20px;
+}
+
+/* =======================faq_wrap============================= */
+
+#faq_wrap {
+    width: 1320px;
+    margin: 0 auto;
+    text-align: left;
+    box-sizing: border-box;
+    padding: 0 250px;
+}
+
+#faq_wrap>h2 {
+    background-color: #e6e6e6;
+    width: 200px;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    padding: 20px 0 24px 0;
+    margin: 150px 0px 100px 310px;
+}
+
+/*제목부분*/
+.title {
+    overflow: hidden;
+    padding: 10px 10px;
+    border-bottom: 1px solid #e6e6e6;
+    padding: 20px 0;
+}
+
+.title_in {
+    float: left;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.plus {
+    float: right;
+    margin-right: 10px;
+}
+
+.text_info {
+    padding: 20px 30px;
+    background: #f3f3f3;
+    display: none;
+    line-height: 28px;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+
+/*+모양 회전관련 속성. 요부분은 반드시 복사해서 가져가세요~*/
+.turn .title img {
+    transform: rotate(45deg);
+}
+
+.plus img {
+    transition: transform 0.5s;
+}
+
+/* ===========================================footer_wrap====================== */
+
+#footer_wrap {
+    height: 400px;
+    background-color: #333;
+    margin-top: 150px;
+}
+
+.footer {
+    width: 1320px;
+    height: 400px;
+    margin: 100px auto;
+    box-sizing: border-box;
+    padding-top: 60px;
+}
+
+.footer_logo a img {
+    height: 50px;
+    padding-bottom: 40px;
+}
+
+.f_gnb {
+    display: flex;
+    float: left;
+}
+
+.f_gnb li a {
+    display: block;
+    color: #666666;
+    margin-right: 60px;
+    margin-bottom: 40px;
+}
+
+.f_gnb li a:hover {
+    color: #acacac;
+    text-decoration: underline;
+}
+
+.footer p {
+    color: #666666;
+    clear: both;
+}
+
+.f_gnb>span {
+    font-size: small;
+}
